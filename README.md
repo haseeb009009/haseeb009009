@@ -1,3 +1,5 @@
+![Haseeb-ur-Rehman — Software QA Engineer](GitHub%20blue%20banner.png)
+
 <div align="center">
 
 # Hi, I'm Haseeb-ur-Rehman 👋
